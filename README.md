@@ -2,30 +2,53 @@
 
 ## 🌟 Project Overview
 
-This project is a single-page application (SPA) built with **React** and **Material UI (MUI)**
+Tech Care is a **single-page application (SPA)** built with **React**, **TypeScript**, and **Material UI (MUI)**. It’s a healthcare dashboard that allows users to view and manage patient information, track key metrics, and visualize data with interactive charts.
 
-The application showcases skills in:
+This project demonstrates skills in:
 
-- **Component-Based Architecture:** Organizing UI into reusable React components.
-- **State Management:** Handling interactive data (e.g., patient selection).
-- **Styling:** Utilizing Material UI's `sx` prop for clean, responsive design and custom styling.
-- **Data Visualization:** Integrating external libraries like **Chart.js** for data display.
-- **Code Structure:** Using TypeScript interfaces for strong typing.
+* **Component-Based Architecture:** Organizing UI into reusable React components.
+* **State Management:** Handling interactive data (e.g., patient selection).
+* **Styling:** Utilizing Material UI's `sx` prop for clean, responsive design.
+* **Data Visualization:** Integrating **Chart.js** for displaying data visually.
+* **Type Safety:** Using TypeScript interfaces for strong typing and maintainable code.
+
+---
+
+## 🚀 Features
+
+* View a list of patients with details such as age and gender.
+* Select a patient to see detailed profile information.
+* Interactive charts displaying patient metrics.
+* Responsive design built with Material UI.
+* Strongly typed codebase with TypeScript.
+
+---
 
 ## ⚙️ Setup and Installation
 
-Follow these steps to get the project running locally.
+Follow these steps to run the project locally.
 
 ### Prerequisites
 
-You need to have **Node.js** and **npm** (Node Package Manager) installed on your system.
+* **Node.js** and **npm** must be installed.  
+* **Node Version:** Developed with Node.js v20.11.0 (compatible with LTS 18.x and 20.x).
 
-Node Version: This project was developed and tested using Node.js v20.11.0. It is also compatible with other versions in the Node.js LTS 18.x and 20.x branches.
+### Installation and Running
 
-### 1. Installation
+1.  **Navigate to the project root folder in your terminal:**
+    ```bash
+    cd your-project-folder
+    ```
 
-Navigate to the root directory of the project in your terminal and run the following command to install all necessary dependencies:
+2.  **Install all necessary dependencies:**
+    ```bash
+    npm install
+    ```
 
-```bash
-npm install
-```
+3.  **Start the development server:**
+    ```bash
+    npm start
+    ```
+
+4.  **View the app:**
+    Open your browser and go to [http://localhost:3000](http://localhost:3000) to view the dashboard.
