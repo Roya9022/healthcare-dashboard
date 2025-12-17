@@ -1,0 +1,47 @@
+{
+  "diagnosisHistoryChart": {
+    "title": "Blood Pressure",
+    "lastMonths": "Last 6 months",
+    "systolicLevelDefault": "Higher than Average",
+    "diastolicLevelDefault": "Lower than Average"
+  },
+  "diagnosticList": {
+    "title": "Diagnostic List",
+    "columns": {
+      "problem": "Problem/Diagnosis",
+      "description": "Description",
+      "status": "Status"
+    }
+  },
+  "labResults": {
+    "title": "Lab Results"
+  },
+  "navigationMenu": {
+    "logoAlt": "Logo",
+    "menuItems": {
+      "overview": "Overview",
+      "patients": "Patients",
+      "schedule": "Schedule",
+      "message": "Message",
+      "transactions": "Transactions"
+    },
+    "doctorName": "Dr. Jose Simmons",
+    "doctorRole": "General Practitioner"
+  },
+  "patientDetails": {
+    "showAllInfo": "Show All Information",
+    "dateOfBirth": "Date of Birth",
+    "gender": "Gender",
+    "contactInfo": "Contact Info",
+    "emergencyContacts": "Emergency Contacts",
+    "insuranceProvider": "Insurance Provider"
+  },
+  "patientsList": {
+    "title": "Patients"
+  },
+  "vitalsCards": {
+    "respiratoryRate": "Respiratory Rate",
+    "temperature": "Temperature",
+    "heartRate": "Heart Rate"
+  }
+}

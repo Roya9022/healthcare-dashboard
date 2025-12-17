@@ -1,0 +1,12 @@
+.card {
+  padding: 20px !important;
+  border-radius: 16px !important;
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-weight: 800 !important;
+  font-size: 24px !important;
+  letter-spacing: 0px !important;
+  color: #072635 !important;
+}
